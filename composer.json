@@ -1,0 +1,19 @@
+{
+    "name": "fredikaputra/vite-csp",
+    "description": "A simple Laravel middleware that automatically adds the Content Security Policy (CSP) header with a cryptographically secure nonce.",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "FredikaPutra\\ViteCsp\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "I Putu Fredika Putra",
+            "email": "paulusfredika@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {}
+}
